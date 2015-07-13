@@ -1,4 +1,4 @@
-# What is C.C.S : Connected Cars' Simulator ?
+### What is C.C.S : Connected Cars' Simulator ?
 
 The Connected Cars' Simulator (or C.C.S) is a project done in collaboration with Matthis GACIARZ and Samir AKNINE of LIRIS (Laboratoire d'InfoRmatique en Image et Systèmes d'information) of the University Claude Bernard Lyon 1.
 
