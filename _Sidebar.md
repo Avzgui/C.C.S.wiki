@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/Avzgui/C.C.S/wiki/getting-started)
 * [How it works](https://github.com/Avzgui/C.C.S/wiki/How-it-works)
  * [Introduction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#introduction)
- * [Layers Pattern](https://github.com/Avzgui/C.C.S/wiki/How-it-works#layers-pattern)
+ * [Layered Design Pattern](https://github.com/Avzgui/C.C.S/wiki/How-it-works#layered-design-pattern)
     * [Environment](https://github.com/Avzgui/C.C.S/wiki/How-it-works#environment)
     * [Interaction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#interaction)
     * [Behavior](https://github.com/Avzgui/C.C.S/wiki/How-it-works#behavior)
