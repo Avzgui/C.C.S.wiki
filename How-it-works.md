@@ -16,6 +16,14 @@ By corollary, the diagram of classes we used for the model side of our applicati
 
 #### Environment
 
+By definition an agent is dependent on its environment but an environment does not know and does not care if there are agents who runs it or changes it.
+
+So the environment layer is defined like this : 
+* The environment can be navigated by agents.
+* The environment guarantees the smooth functioning of its physical.
+* The environment considers agents as any other parties making body of it.
+* The environment can generate stimuli.
+
 #### Interaction
 
 #### Behavior
