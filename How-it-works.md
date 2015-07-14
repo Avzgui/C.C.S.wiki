@@ -2,7 +2,7 @@
 
 For this project we had to use different types of agents that had not at all the same behavior. A small ecosystem. So we've decided to find a personal pattern design for programming the agents.
 
-![](file:///home/avzgui/Images/CCS_img/MSA_Agent_Layer_Design_Pattern.png)
+![An agent's layers design pattern](http://avzgui.github.io/C.C.S/images/MSA_Agent_Layer_Design_Pattern.png?raw=true)
 
 ### Layers Pattern
 
