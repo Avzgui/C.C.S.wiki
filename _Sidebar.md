@@ -3,16 +3,16 @@
 * [How it works](https://github.com/Avzgui/C.C.S/wiki/How-it-works)
  * [Introduction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#introduction)
  * [Layers Pattern](https://github.com/Avzgui/C.C.S/wiki/How-it-works#layers-pattern)
-    * Environment
-    * Interaction
-    * Behavior
-    * Raisonning
-    * Memory
- * Classes Definition
-    * Model
-    * Environment
-    * Agent
-    * Body
-    * Brain
+    * [Environment](https://github.com/Avzgui/C.C.S/wiki/How-it-works#environment)
+    * [Interaction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#interaction)
+    * [Behavior](https://github.com/Avzgui/C.C.S/wiki/How-it-works#behavior)
+    * [Reasonning](https://github.com/Avzgui/C.C.S/wiki/How-it-works#reasonning)
+    * [Memory](https://github.com/Avzgui/C.C.S/wiki/How-it-works#memory)
+ * [Classes Definition](https://github.com/Avzgui/C.C.S/wiki/How-it-works#classes-definition)
+    * [Model](https://github.com/Avzgui/C.C.S/wiki/How-it-works#model)
+    * [Environment](https://github.com/Avzgui/C.C.S/wiki/How-it-works#environment-1)
+    * [Agent](https://github.com/Avzgui/C.C.S/wiki/How-it-works#agent)
+    * [Body](https://github.com/Avzgui/C.C.S/wiki/How-it-works#body)
+    * [Brain](https://github.com/Avzgui/C.C.S/wiki/How-it-works#brain)
     * Project's class diagram
 * How to use
