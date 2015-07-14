@@ -8,7 +8,7 @@ We thus reached a layered design, we each layers who defined a particularity of 
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/MSA_Agent_Layer_Design_Pattern.png?raw=true)
 
-By corollary, the diagram of classes we used for the model side of our application look likes something like this.
+By corollary, the diagram of classes we used for the model side of our application looks like something like this.
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/Class_diagram.png?raw=true)
 
