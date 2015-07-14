@@ -4,13 +4,13 @@ For this project we had to use different types of agents that had not at all the
 
 So we've decided to find a general pattern design for programming our agents (and others). 
 
-We thus reached a layered design, we each layers who defined a particularity of the agent :
+We thus reached a layered design, we each layers who defined a particularity of the agent.
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/MSA_Agent_Layer_Design_Pattern.png?raw=true)
 
-By corollary, the diagram of classes we used look likes something like this :
+By corollary, the diagram of classes we used for the model side of our application look likes something like this.
 
-![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/Class_Diagram.png?raw=true)
+![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/Class_diagram.png?raw=true)
 
 ### Layered Design Pattern
 
