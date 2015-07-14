@@ -1,11 +1,18 @@
 * Home
 * Getting Started
-* How it works ?
+* How it works
  * Introduction
- * Layers Pattern and Classes definition
+ * Layers Pattern
     * Environment
-    * A_Body and Interaction layer
-    * Behavior layer
-    * Raisonning layer
-    * Memory layer
-* How to do ?
+    * Interaction
+    * Behavior
+    * Raisonning
+    * Memory
+ * Classes Definition
+    * Model
+    * Environment
+    * Agent
+    * Body
+    * Brain
+    * Project's class diagram
+* How to use
