@@ -8,7 +8,7 @@ We thus reached a layered design, with each layer who defined a particularity of
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/MSA_Agent_Layer_Design_Pattern.png?raw=true)
 
-By corollary, the diagram of classes we used for the model side of our application looks like something like this.
+By corollary, the diagram of classes we used, for the model side of our application, looks like something like this.
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/Class_diagram.png?raw=true)
 
@@ -38,7 +38,16 @@ So, the interaction layer is defined like this :
 
 #### Behavior
 
+An agent is defined by a loop of actions that he always does, in the same order.
+
+So, the behavior layer is defined like this :
+* The behavior layer implements this loop of actions.
+* The behavior layer defines in which order the actions will be done.
+* The behavior layer should be thought in real time ('cause it is the only layer of the agents that can be run in parallel).
+
 #### Reasonning
+
+
 
 #### Memory
 
