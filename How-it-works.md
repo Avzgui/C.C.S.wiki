@@ -40,6 +40,8 @@ So, the interaction layer is defined like this :
 
 An agent is defined by a loop of actions that he always does, in the same order.
 
+An action defines which motor function of the interaction layer it will be triggered, and how it will be triggered. 
+
 So, the behavior layer is defined like this :
 * The behavior layer implements this loop of actions.
 * The behavior layer defines in which order the actions will be done.
