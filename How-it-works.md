@@ -49,9 +49,23 @@ So, the behavior layer is defined like this :
 
 #### Reasonning
 
+By definition an agent is able to gather information of the environment (that the interaction layer's work) and defining what actions do accordingly.
 
+So, the reasonning layer is defined like this :
+* The reasonning layer implements all the methods that the agent use to define which action done or not.
+* The reasonning layer could returns several actions.
+* The reasonning layer could be modules runs in parallel of the behavior layer and sent their results after.
+* The reasonning layer could absolutly implements a neural network.
+* The reasonning layer is the only one that can interact with the memory layer.
 
 #### Memory
+
+Sometimes, an agent needs to remember what it was done before, what it was his previous states or positions. Or remember with which other agents his was already interacted and how.
+
+So, the memory layer is defined like this :
+* The memory layer implements all the attributes the agent needs to remember things.
+* The memory layer could implements long-term and short-term memories.
+* The memory layer not necessary implements list or map, it's also could be files or database.
 
 ### Classes Definition
 
