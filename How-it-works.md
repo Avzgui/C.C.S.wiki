@@ -71,12 +71,34 @@ So, the memory layer is defined like this :
 
 #### Model
 
+If a MAS is the set composed by the envrionment, agents and all their interactions, the Model class is not the MAS it creates the elements of the MAS and get some statistics from them.
+
+Here the elements created are the environment, the infrastructure agents and the vehicle agents.
+
 #### Environment
+
+The environment class implements the infrastructure of the roads network of the simulation, as well as the vehicle agents' bodies.
+
+It is also used to update the positions of the movable agents.
 
 #### Agent
 
+The agent class, and its children, is used to create the parts (the body and the brain) of the agent and also to get some statistics concerning the agent from the different parts of the agent.
+
 #### Body
 
+The body class, and its children, is the implementation of the interaction layer from the Layered Agent patern.
+
+It is created by the agent class and in interaction with the environment class and a brain class.
+
 #### Brain
+
+The brain class, and its children, is the implementation of several layer from the Layered Agent pattern :
+ 
+ * The run method (abstract in the mother class) is the implementation of the behavior layer, calling reasonning methods according with the messages received by the body class.
+ * The private methods are the implementation of the reasonning layer.
+ * Some attributes (with "memory" in their name) are the implementation of the memory layer, this memory attributes may only be used by the reasonning methods.
+
+It is created by the agent class, and in interaction with a body class, giving it orders.
 
 #### Project's Class Diagram
