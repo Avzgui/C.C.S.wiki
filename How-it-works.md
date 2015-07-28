@@ -12,7 +12,7 @@ By corollary, the diagram of classes we used, for the model side of our applicat
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/Class_diagram.png?raw=true)
 
-### Layered Design Pattern
+### Layered Agent
 
 #### Environment
 
