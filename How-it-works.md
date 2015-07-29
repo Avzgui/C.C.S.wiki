@@ -101,4 +101,6 @@ The brain class, and its children, is the implementation of several layer from t
 
 It is created by the agent class, and in interaction with a body class, giving it orders.
 
-#### Project's Class Diagram
+### Project's Class Diagram
+
+![Class Diagram](http://avzgui.github.io/C.C.S/images/CCS_Class_Diagram.png?raw=true)
