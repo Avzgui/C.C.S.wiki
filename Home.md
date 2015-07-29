@@ -12,7 +12,7 @@ This Wiki is here to teach you how this program works, how to use and improve it
 * [Getting Started](https://github.com/Avzgui/C.C.S/wiki/getting-started)
 * [How it works](https://github.com/Avzgui/C.C.S/wiki/How-it-works)
  * [Introduction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#introduction)
- * [Layered Design Pattern](https://github.com/Avzgui/C.C.S/wiki/How-it-works#layered-design-pattern)
+ * [Layered Agent](https://github.com/Avzgui/C.C.S/wiki/How-it-works#layered-agent)
     * [Environment](https://github.com/Avzgui/C.C.S/wiki/How-it-works#environment)
     * [Interaction](https://github.com/Avzgui/C.C.S/wiki/How-it-works#interaction)
     * [Behavior](https://github.com/Avzgui/C.C.S/wiki/How-it-works#behavior)
@@ -24,6 +24,6 @@ This Wiki is here to teach you how this program works, how to use and improve it
     * [Agent](https://github.com/Avzgui/C.C.S/wiki/How-it-works#agent)
     * [Body](https://github.com/Avzgui/C.C.S/wiki/How-it-works#body)
     * [Brain](https://github.com/Avzgui/C.C.S/wiki/How-it-works#brain)
-    * [Project's class diagram](https://github.com/Avzgui/C.C.S/wiki/How-it-works#projects-class-diagram)
+ * [Project's class diagram](https://github.com/Avzgui/C.C.S/wiki/How-it-works#projects-class-diagram)
 * How to use
 * TODO
