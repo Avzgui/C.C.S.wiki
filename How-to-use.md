@@ -38,4 +38,4 @@
 
 #### Intersection Creation
 
-![Intersection](avzgui.github.io)
+!![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?raw=true)
