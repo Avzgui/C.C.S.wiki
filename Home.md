@@ -25,5 +25,6 @@ This Wiki is here to teach you how this program works, how to use and improve it
     * [Body](https://github.com/Avzgui/C.C.S/wiki/How-it-works#body)
     * [Brain](https://github.com/Avzgui/C.C.S/wiki/How-it-works#brain)
  * [Project's class diagram](https://github.com/Avzgui/C.C.S/wiki/How-it-works#projects-class-diagram)
-* How to use
-* TODO
+* [How to use](https://github.com/Avzgui/C.C.S/wiki/How-to-use)
+ * [How the environment was created ?](https://github.com/Avzgui/C.C.S/wiki/How-to-use#how-the-environment-was-created-)
+ * [How to get some statistics from the MAS ?](https://github.com/Avzgui/C.C.S/wiki/How-to-use#how-to-get-some-statistics-from-the-mas-)
