@@ -1,6 +1,10 @@
 ### How the environment was created ?
 
+The environment is a dynamical matrix of infrastructures, who could be roads or intersections. And those infrastructures are also defined by a matrix of cells. So the environnement is a matrix of cells, but not directly.
+
 #### XML Initialisation
+
+The model class has a method used to load an environment (or rather a roads network) from a XML file who respect the DTD below.
 
 ```DTD
 <?xml version="1.0" encoding="UTF-8"?>
@@ -38,4 +42,6 @@
 
 #### Intersection Creation
 
-![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?raw=true)
+An
+
+![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?width=100)
