@@ -56,3 +56,9 @@ It's the intersection class who, with its paramaters, will creates all its traje
 #### Road Creation
 
 TODO
+
+### How to get some statistics from the MAS ?
+
+The best way to get statistics from MAS with our implementation is to use the agent classes as observer of the its body and brain classes. And made the model class as the observer of the agent classes.
+
+Then the model class will write this statistics in a file, for each simulation.
