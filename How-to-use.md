@@ -47,7 +47,7 @@ An intersection is defined by several parameters :
 * Its size of the different input and ouput.
 * Its position in the infrastructures' map.
 
-![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?width=100)
+![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?raw=true)
 
 When the model class is loading the environment, and more particularly an intersection, it create the intersection and determine its position in the cells' map compared to its neighbors infrastructures.
 
@@ -59,6 +59,6 @@ TODO
 
 ### How to get some statistics from the MAS ?
 
-The best way to get statistics from MAS with our implementation is to use the agent classes as observer of the its body and brain classes. And made the model class as the observer of the agent classes.
+The best way to get statistics from the MAS with our implementation is to use the agent classes as observer of the its body and brain classes. And made the model class as the observer of the agent classes.
 
 Then the model class will write this statistics in a file, for each simulation.
