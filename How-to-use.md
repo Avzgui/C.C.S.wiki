@@ -42,6 +42,17 @@ The model class has a method used to load an environment (or rather a roads netw
 
 #### Intersection Creation
 
-An
+An intersection is defined by several parameters :
+* Its number of lane in the different input and output (North, South, East and West).
+* Its size of the different input and ouput.
+* Its position in the infrastructures' map.
 
 ![An agent's layered design pattern](http://avzgui.github.io/C.C.S/images/intersection.png?width=100)
+
+When the model class is loading the environment, and more particularly an intersection, it create the intersection and determine its position in the cells' map compared to its neighbors infrastructures.
+
+It's the intersection class who, with its paramaters, will creates all its trajectories.
+
+#### Road Creation
+
+TODO
